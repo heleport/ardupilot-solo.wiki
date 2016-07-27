@@ -1,8 +1,7 @@
-
-==Install GCC Arm embedded==
+## Install GCC Arm embedded
 * https://launchpad.net/gcc-arm-embedded/+milestone/4.7-2014-q2-update
 
-==How to build==
+## How to build
 
 1. Clone the repo
 2. Clone https://github.com/3drobotics/PX4NuttX beside it
