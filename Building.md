@@ -19,9 +19,10 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ## How to build
 
 1. Clone the repo
-2. Clone https://github.com/3drobotics/PX4NuttX beside it
-3. Clone https://github.com/3drobotics/PX4Firmware-solo, rename its folder to `PX4Firmware`
-4. Now you should have three folders beside each other: `PX4NuttX`, `PX4Firmware` and `ardupilot-solo`
-5. `cd ardupilot-solo/ArduCopter`
-6. `make px4-v2`
-7. `make sitl` to make `ArduCopter.elf`
+1. Clone https://github.com/3drobotics/PX4NuttX beside it
+1. Clone https://github.com/3drobotics/PX4Firmware-solo, rename its folder to `PX4Firmware`
+1. Now you should have three folders beside each other: `PX4NuttX`, `PX4Firmware` and `ardupilot-solo`
+1. `cd ardupilot-solo/ArduCopter`
+1. `make px4-clean`
+1. `make px4-v2`
+1. `make sitl` to make `ArduCopter.elf`
