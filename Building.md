@@ -1,7 +1,8 @@
 ## Install GCC Arm embedded
 * `wget https://launchpad.net/gcc-arm-embedded/+milestone/4.7-2014-q2-update`
 * `tar xjf gcc-arm-none-eabi-4_7-2014q2-20140408-mac.tar.bz2`
-* `gcc-arm-none-eabi-4_7-2014q2/bin/arm-none-eabi-gcc --version`
+* `./gcc-arm-none-eabi-4_7-2014q2/bin/arm-none-eabi-gcc --version`
+* `sudo ln -s ./gcc-arm-none-eabi-4_7-2014q2/bin/arm-none-eabi-gcc /usr/local/bin/arm-none-eabi-gcc
 
 ```
 (ddc) Alexs-MacBook-Air:bin alex$ ./arm-none-eabi-gcc --version
