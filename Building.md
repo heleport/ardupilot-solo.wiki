@@ -1,5 +1,6 @@
 ## Install GCC Arm embedded
 * `brew install gcc-arm-none-eabi-47`
+
 ### Manually
 * `wget https://launchpad.net/gcc-arm-embedded/+milestone/4.7-2014-q2-update`
 * `tar xjf gcc-arm-none-eabi-4_7-2014q2-20140408-mac.tar.bz2`
